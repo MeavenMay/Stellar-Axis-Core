@@ -1,0 +1,19 @@
+{
+  "name": "@stellar-axis/sdk",
+  "version": "0.1.0",
+  "description": "The official SDK for interacting with Stellar Axis smart accounts.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^11.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "license": "Apache-2.0"
+}

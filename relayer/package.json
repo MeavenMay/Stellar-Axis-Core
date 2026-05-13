@@ -1,0 +1,16 @@
+{
+  "name": "@stellar-axis/relayer",
+  "version": "0.1.0",
+  "description": "The fee-sponsorship relayer for Stellar Axis.",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx --watch src/index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.0.0",
+    "@stellar/stellar-sdk": "^11.0.0",
+    "tsx": "^4.0.0"
+  },
+  "license": "Apache-2.0"
+}
